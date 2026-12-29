@@ -1,0 +1,852 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta name="robots" content="noindex,nofollow">
+<meta charset="utf-8">
+
+
+
+
+<link rel="shortcut icon" href="favicon.ico" type="image/x-icon">
+<link rel="icon" href="favicon.ico" type="image/x-icon">
+<meta name="title" content="리바이어던">
+<meta name="keywords" content="병원전문마케팅,병원브랜드디자인,홈페이지제작,인쇄물제작,울산광고,울산병원마케팅,울산온라인마케팅">
+<meta name="description" content="병원마케팅부터 브랜딩까지 도와드리는 리바이어던입니다.">
+<meta name="robots" content="index,follow" />
+
+<link rel="canonical" href="../../../index.html">
+<meta property="og:type" content="website"> 
+<meta property="og:title" content="리바이어던">
+<meta property="og:description" content="치과전문마케팅,홈페이지제작,인쇄물제작,병원브랜드디자인">
+<meta property="og:image" content="http://xn--en1b03j23bv0p88b.kr/theme/oneup/img/sns.jpg">
+<meta property="og:url" content="http://xn--en1b03j23bv0p88b.kr">
+
+
+<title>리바이어던</title>
+<link rel="stylesheet" href="../css/default.css">
+<!--[if lte IE 8]>
+<script src="../../../js/html5.js"></script>
+<![endif]-->
+
+<link rel="stylesheet" href="../css/common/reset.css">
+<link rel="stylesheet" href="../css/common/headStyle.css">
+<link rel="stylesheet" href="../css/common/footerStyle.css">
+<link rel="stylesheet" href="../css/mainStyle.css">
+<link rel="stylesheet" href="../css/sub/introduce.css">
+<link rel="stylesheet" href="../css/sub/directions.css">
+<link rel="stylesheet" href="../css/table/gallery_table.css">
+<link rel="stylesheet" href="../css/table/webzine_table.css">
+<link rel="stylesheet" href="../css/sub/bs_info.css">
+<link rel="stylesheet" href="../css/sub/bs_area.css">
+<link rel="stylesheet" href="../css/common/common.css">
+<link rel="stylesheet" href="../css/table/basic_table.css">
+<link rel="stylesheet" href="../css/table/contact_us.css">
+<link rel="stylesheet" href="../css/table/qa.css">
+<link rel="stylesheet" href="../css/table/faq.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/4.5.0/css/swiper.min.css">
+<link rel="stylesheet" href="../css/common/animate.css">
+<!--[if IE]> 
+<link rel="stylesheet" href="../css/ie.css">
+<![endif]-->
+<!--[if IE 9]>
+<link rel="stylesheet" href="../css/ie9.css">
+<![endif]-->
+
+<script>
+// 자바스크립트에서 사용하는 전역변수 선언
+var g5_url       = "../../..";
+var g5_bbs_url   = "../../../bbs";
+var g5_is_member = "";
+var g5_is_admin  = "";
+var g5_is_mobile = "";
+var g5_bo_table  = "";
+var g5_sca       = "";
+var g5_editor    = "";
+var g5_cookie_domain = "";
+</script>
+<script src="../../../js/jquery-1.8.3.min.js"></script>
+<script src="../../../js/jquery.menu.js"></script>
+<script src="../../../js/common.js"></script>
+<script src="../../../js/wrest.js"></script>
+<script src="../../../js/placeholders.min.js"></script>
+<script src="../js/site.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/4.5.0/js/swiper.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/wow/1.1.2/wow.min.js"></script>
+<script src="../js/jquery.rwdImageMaps.min.js"></script>
+
+<link rel="stylesheet" href="../../../js/font-awesome/css/font-awesome.min.css">
+	
+	
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/Swiper/4.5.0/css/swiper.min.css">
+<script src="https://cdnjs.cloudflare.com/ajax/libs/Swiper/4.5.0/js/swiper.min.js"></script>
+<script src="../../../js/jquery.rwdImageMaps.min.js"></script>
+<script src="../../../js/jquery.rwdImageMaps.js"></script>	
+	
+	
+	
+	
+<!-- Matomo -->
+<script type="text/javascript">
+  var _paq = window._paq || [];
+  /* tracker methods like "setCustomDimension" should be called before "trackPageView" */
+  _paq.push(['trackPageView']);
+  _paq.push(['enableLinkTracking']);
+  (function() {
+    var u="//oneupcreative.kr/matomo/";
+    _paq.push(['setTrackerUrl', u+'matomo.php']);
+    _paq.push(['setSiteId', '1']);
+    var d=document, g=d.createElement('script'), s=d.getElementsByTagName('script')[0];
+    g.type='text/javascript'; g.async=true; g.defer=true; g.src=u+'matomo.js'; s.parentNode.insertBefore(g,s);
+  })();
+</script>
+<!-- End Matomo Code -->
+	
+	
+</head>
+<body>
+
+<script>
+    new WOW().init();
+</script>
+
+<script>
+    $(function() {
+//        $("#gnb .gnb_1dli").mouseenter(function() {
+//            var menuWidth = $("#gnb .gnb_1dli").outerWidth();
+//            var menuLeft = 0;
+//            var index = $(this).index();
+//
+//            for (var i = 0; i <= index - 1; i++) {
+//                menuLeft += $("#gnb .gnb_1dli").eq(i).outerWidth();
+//            }
+//            menuLeft -= $(this).outerWidth();
+//            $("#nav_bar").stop().animate({
+//                width: menuWidth,
+//                left: menuLeft
+//            }, 300);
+//        });
+
+        $("#gnb").mouseleave(function() {
+            $("#nav_bar").stop().animate({
+                width: 0,
+                left: 0
+            }, 0);
+        });
+        setInterval(function() {
+            if ($(window).scrollTop() >= 90) {
+                $("#hd").addClass("scrollBg");
+                $("#logo img.logo_pc").attr("src", "../../../theme/oneup/img/common/logo.png");
+            } else {
+                $("#hd").removeClass("scrollBg");
+                $("#logo img.logo_pc").attr("src", "../../../theme/oneup/img/common/logo_white.png");
+            }
+        }, 300);
+    });
+</script>
+
+
+
+
+            
+
+
+<!-- 상단 시작 { -->
+<div id="hd">
+    <h1 id="hd_h1">리바이어던</h1>
+
+    <div id="skip_to_container"><a href="#container">본문 바로가기</a></div>
+
+        <div id="hd_wrapper">
+        <div class="inner">
+            <div id="mb-open-menu">
+                <span class="line1"></span>
+                <span class="line2"></span>
+                <span class="line3"></span>
+            </div>
+            <div id="tnb">
+                <ul>
+                                        <li class="join"><a href="#"><i class="fa fa-user-plus" aria-hidden="true"></i> 회원가입</a></li>
+                    <li class="login"><a href="#"><b><i class="fa fa-sign-in" aria-hidden="true"></i> 로그인</b></a></li>
+                                    </ul>
+            </div>
+            
+           
+            <div id="logo">
+                <a href="../../../index.html">
+                    <img class="logo_pc" src="../img/common/logo_white.png" alt="리바이어던">
+                    <img class="logo_mobile" src="../img/common/logo_white.png" alt="리바이어던">
+                </a>
+            </div>
+            <nav id="gnb">
+                <h2>메인메뉴</h2>
+                <div class="gnb_wrap">
+                    <ul id="gnb_1dul">
+                        <li class="gnb_1dli gnb_mnal"><button type="button" class="gnb_menu_btn"><i class="fa fa-bars" aria-hidden="true"></i><span class="sound_only">전체메뉴열기</span></button></li>
+                                                <li class="gnb_1dli" style="z-index:999">
+                            <a href="../business/business_01.html" target="_self" class="gnb_1da">홈페이지제작</a>
+                                                    </li>
+                                                <li class="gnb_1dli" style="z-index:998">
+                            <a href="../business/business_02.html" target="_self" class="gnb_1da">비대면프로젝트</a>
+                                                    </li>
+                                                <li class="gnb_1dli" style="z-index:997">
+                            <a href="../business/business_03.html" target="_self" class="gnb_1da">병원디자인지원/인쇄물제작</a>
+                                                    </li>
+                                                <li class="gnb_1dli" style="z-index:996">
+                            <a href="#" target="_self" class="gnb_1da">문의게시판</a>
+                                                    </li>
+                                            </ul>
+                </div>
+                <div id="nav_bar"></div>
+            </nav>
+            <script>
+                $(function() {
+                    $(".gnb_menu_btn").click(function() {
+                        $("#gnb_all").show();
+                    });
+                    $(".gnb_close_btn").click(function() {
+                        $("#gnb_all").hide();
+                    });
+                });
+            </script>
+        </div>
+    </div>
+</div>
+<!-- } 상단 끝 -->
+<!--<div class="popup_log">-->
+    
+<!--</div>-->
+
+<hr>
+
+<!-- 콘텐츠 시작 { -->
+<div id="wrapper">
+    <div id="container_wr">
+
+        <div id="container">
+            <h2 id="container_title"><span title="리바이어던">리바이어던</span></h2>
+
+
+<div class="sub1_bannerwrap">
+    <div class="bnr_img"><img src="../img/sub/sub_banner_img.png" alt=""></div>
+    <div class="inner">
+        <div class="imgtextwrap">
+            <div class="bnr_text">
+                <h2 class="wow fadeInDown">'골뱅이커뮤니케이션은'</h2>
+                <h3 class="wow fadeInDown" data-wow-delay="0.3s">온라인 마케팅 전문 기업입니다.</h3>
+                <p class="wow fadeInDown" data-wow-delay="0.5s">정확한 데이터와 골뱅이 커뮤니케이션만의 풍부한 경험으로<br>고객의 비즈니스 성장과 성공을 위해 최선을 다하고 있습니다.</p>
+            </div>
+            <div class="bnr_hexagon">
+                <div class="wow bounceInUp"><img src="../img/sub/hexagon1.png" alt=""></div>
+                <div class="wow bounceInUp" data-wow-delay="0.1s"><img src="../img/sub/hexagon2.png" alt=""></div>
+                <div class="wow bounceInUp" data-wow-delay="0.2s"><img src="../img/sub/hexagon3.png" alt=""></div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="sub_intro">
+    <div class="section sub1-1">
+        <div class="inner">
+            <div class="con1wrap">
+                <div class="title_wrap">
+                    <h4 class="wow flipInX">골뱅이커뮤니케이션 목표</h4>
+                    <p class="wow fadeInDown">고객의 비즈니스 성장과 성공을 생각하는 마케팅</p>
+                </div>
+                <div class="art_wrap1">
+                    <div class="left_area wow bounceInLeft">
+                        <div><img src="../img/sub/professional.png" alt=""></div>
+                    </div>
+                    <div class="right_area wow bounceInRight">
+                        <ul>
+                            <li>
+                                <div class="con1_img"><img src="../img/sub/subicon1.png" alt=""></div>
+                                <div class="con1_tbox">
+                                    <h5>01. Professional</h5>
+                                    <p>골뱅이커뮤니케이션은 각 분야별 최고의 마케팅 전문가들이<br>성공을 위한 최적의 솔루션을 제안합니다.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="con1_img"><img src="../img/sub/subicon2.png" alt=""></div>
+                                <div class="con1_tbox">
+                                    <h5>01. Professional</h5>
+                                    <p>골뱅이커뮤니케이션은 각 분야별 최고의 마케팅 전문가들이<br>성공을 위한 최적의 솔루션을 제안합니다.</p>
+                                </div>
+                            </li>
+                            <li>
+                                <div class="con1_img"><img src="../img/sub/subicon3.png" alt=""></div>
+                                <div class="con1_tbox">
+                                    <h5>01. Professional</h5>
+                                    <p>골뱅이커뮤니케이션은 각 분야별 최고의 마케팅 전문가들이<br>성공을 위한 최적의 솔루션을 제안합니다.</p>
+                                </div>
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="section sub1-2">
+        <div class="inner">
+            <div>
+                <div class="title_wrap">
+                    <h4 class="wow flipInX">골뱅이커뮤니케이션 비젼</h4>
+                    <p class="wow fadeInDown">마케팅에 감정을 더하다</p>
+                </div>
+                <div class="art_wrap2">
+                    <div class="article wow bounceInUp">
+                        <div><img src="../img/sub/vision_icon1.png" alt=""></div>
+                        <div class="blueline">
+                            <div></div>
+                        </div>
+                        <div class="tbox">
+                            <h5>한발 앞서가는 스마트한 마케팅</h5>
+                            <p>미래를 향한 노력과 급변하는 시대를<br>한발 먼저 나아가는 스마트한 마케팅</p>
+                        </div>
+                    </div>
+                    <div class="article wow bounceInUp" data-wow-delay="0.1s">
+                        <div><img src="../img/sub/vision_icon2.png" alt=""></div>
+                        <div class="blueline">
+                            <div></div>
+                        </div>
+                        <div class="tbox">
+                            <h5>창의력적인 마케팅</h5>
+                            <p>다른 마케팅회사와 차별화 된<br>크리에이티브한 기획과 마케팅</p>
+                        </div>
+                    </div>
+                    <div class="article wow bounceInUp" data-wow-delay="0.2s">
+                        <div><img src="../img/sub/vision_icon3.png" alt=""></div>
+                        <div class="blueline">
+                            <div></div>
+                        </div>
+                        <div class="tbox">
+                            <h5>함께 성장하는 마케팅</h5>
+                            <p>고객과 함께 같이 성장해가고 발전해가는<br>골뱅이커뮤니케이션</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </div>
+    <div class="section sub1-3">
+        <div class="inner">
+            <div class="con3wrap">
+                <div class="title_wrap">
+                    <h4 class="wow flipInX">골뱅이커뮤니케이션 연혁</h4>
+                </div>
+                <section class="con3_sect1">
+                    <article class="wow bounceInUp clearfix">
+                        <div class="line"></div>
+                        <h5 class="year">2018</h5>
+                        <div class="desc">
+                            <span class="date">2018.04</span>
+                            <p>디자인 아웃소싱 전문 플랫폼 디자인 및 개발</p>
+                        </div>
+                    </article>
+                    <article class="wow bounceInUp clearfix">
+                        <div class="line"></div>
+                        <h5 class="year">2017</h5>
+                        <div class="desc">
+                            <span class="date">2017.05</span>
+                            <p>티에이 영상광고 및 홍보 포스터 기획물 제작</p>
+                        </div>
+                        <div class="desc">
+                            <span class="date">2017.07</span>
+                            <p>기획 사업부 신설</p>
+                        </div>
+                        <div class="desc">
+                            <span class="date">2017.09</span>
+                            <p>마케팅 성과 측정 솔루션</p>
+                        </div>
+                    </article>
+                    <article class="wow bounceInUp clearfix">
+                        <div class="line"></div>
+                        <h5 class="year">2016</h5>
+                        <div class="desc">
+                            <span class="date">2016.03</span>
+                            <p>호로나민씨 포스터 및 영상 제작</p>
+                        </div>
+                        <div class="desc">
+                            <span class="date">2016.05</span>
+                            <p>에이스컴퍼니 투자 유치 빅데이터 분석 연구소 설립</p>
+                        </div>
+                        <div class="desc">
+                            <span class="date">2016.05</span>
+                            <p>구로디지한국기획 인수</p>
+                        </div>
+                    </article>
+                    <article class="wow bounceInUp clearfix" data-wow-delay="0.1s">
+                        <div class="line"></div>
+                        <h5 class="year">2015</h5>
+                        <div class="desc">
+                            <span class="date">2015.04</span>
+                            <p>디자인 개발 산업부 신설</p>
+                        </div>
+                        <div class="desc">
+                            <span class="date">2015.11</span>
+                            <p>미래전략사업부 신설</p>
+                        </div>
+                    </article>
+                    <article class="wow bounceInUp clearfix" data-wow-delay="0.1s">
+                        <div class="line"></div>
+                        <h5 class="year">2014</h5>
+                        <div class="desc">
+                            <span class="date">2014.05</span>
+                            <p>티에이 인수</p>
+                        </div>
+                        <div class="desc">
+                            <span class="date">2014.07</span>
+                            <p>빅데이터 기반 마케팅 솔루션 개발</p>
+                        </div>
+                        <div class="desc">
+                            <span class="date">2014.08</span>
+                            <p>마케팅 성과측정 솔루션</p>
+                        </div>
+                        <div class="desc">
+                            <span class="date">2014.12</span>
+                            <p>호릴디자인 플랫폼 개발</p>
+                        </div>
+                    </article>
+                    <article class="wow bounceInUp clearfix" data-wow-delay="0.1s">
+                        <div class="line"></div>
+                        <h5 class="year">2013</h5>
+                        <div class="desc">
+                            <span class="date">2013.05</span>
+                            <p>골뱅이커뮤니케이션 시작</p>
+                        </div>
+                        <div class="desc">
+                            <span class="date">2013.07</span>
+                            <p>SNS 기획 사업부 신설</p>
+                        </div>
+                    </article>
+                </section>
+
+                <div class="swiper-container sub_intro">
+                    <div class="swiper-wrapper">
+                        <div class="swiper-slide">
+                            <div class="line"></div>
+                            <h5 class="year">2018</h5>
+                            <div class="desc">
+                                <span class="date">2018.04</span>
+                                <p>디자인 아웃소싱 전문 플랫폼 디자인 및 개발</p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="line"></div>
+                            <h5 class="year">2017</h5>
+                            <div class="desc">
+                                <span class="date">2017.05</span>
+                                <p>티에이 영상광고 및 홍보 포스터 기획물 제작</p>
+                            </div>
+                            <div class="desc">
+                                <span class="date">2017.07</span>
+                                <p>기획 사업부 신설</p>
+                            </div>
+                            <div class="desc">
+                                <span class="date">2017.09</span>
+                                <p>마케팅 성과 측정 솔루션</p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="line"></div>
+                            <h5 class="year">2016</h5>
+                            <div class="desc">
+                                <span class="date">2016.03</span>
+                                <p>호로나민씨 포스터 및 영상 제작</p>
+                            </div>
+                            <div class="desc">
+                                <span class="date">2016.05</span>
+                                <p>에이스컴퍼니 투자 유치 빅데이터 분석 연구소 설립</p>
+                            </div>
+                            <div class="desc">
+                                <span class="date">2016.05</span>
+                                <p>구로디지한국기획 인수</p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="line"></div>
+                            <h5 class="year">2015</h5>
+                            <div class="desc">
+                                <span class="date">2015.04</span>
+                                <p>디자인 개발 산업부 신설</p>
+                            </div>
+                            <div class="desc">
+                                <span class="date">2015.11</span>
+                                <p>미래전략사업부 신설</p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="line"></div>
+                            <h5 class="year">2014</h5>
+                            <div class="desc">
+                                <span class="date">2014.05</span>
+                                <p>티에이 인수</p>
+                            </div>
+                            <div class="desc">
+                                <span class="date">2014.07</span>
+                                <p>빅데이터 기반 마케팅 솔루션 개발</p>
+                            </div>
+                            <div class="desc">
+                                <span class="date">2014.08</span>
+                                <p>마케팅 성과측정 솔루션</p>
+                            </div>
+                            <div class="desc">
+                                <span class="date">2014.12</span>
+                                <p>호릴디자인 플랫폼 개발</p>
+                            </div>
+                        </div>
+                        <div class="swiper-slide">
+                            <div class="line"></div>
+                            <h5 class="year">2013</h5>
+                            <div class="desc">
+                                <span class="date">2013.05</span>
+                                <p>골뱅이커뮤니케이션 시작</p>
+                            </div>
+                            <div class="desc">
+                                <span class="date">2013.07</span>
+                                <p>SNS 기획 사업부 신설</p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+        <div class="btnWrap">
+            <div class="swiper-button-next1"><img src="../img/sub/sub1_prevbtn.png" alt=""></div>
+
+            <div class="swiper-button-prev1"><img src="../img/sub/sub1_nextbtn.png" alt=""></div>
+        </div>
+    </div>
+</div>
+<script>
+    new WOW().init();
+</script>
+<!-- Initialize Swiper -->
+<script>
+    var swiper = new Swiper('.swiper-container.sub_intro', {
+
+        spaceBetween: 0,
+
+        centeredSlides: true,
+
+        loop: true,
+
+        /* autoplay: {
+
+             delay: 3500,
+
+             disableOnInteraction: false,
+
+         },*/
+
+
+        navigation: {
+
+            nextEl: '.swiper-button-prev1',
+
+            prevEl: '.swiper-button-next1',
+
+        },
+
+    });
+</script>
+
+    </div>
+</div>
+        
+       <div id="aside">
+           <div class="close_menu" id="mobile_menu_close">
+                <span class="close-line1"></span>
+                <span class="close-line2"></span>
+            </div>   
+            <div class="mobile_menu">
+                <ul>
+                                        <li class="mobile-list">
+
+                        <a href="../business/business_01.html" target="_self" class="gnb_1da">홈페이지제작</a>
+                        
+						
+						                    </li>
+				
+                                        <li class="mobile-list">
+
+                        <a href="../business/business_02.html" target="_self" class="gnb_1da">비대면프로젝트</a>
+                        
+						
+						                    </li>
+				
+                                        <li class="mobile-list">
+
+                        <a href="../business/business_03.html" target="_self" class="gnb_1da">병원디자인지원/인쇄물제작</a>
+                        
+						
+						                    </li>
+				
+                                        <li class="mobile-list">
+
+                        <a href="#" target="_self" class="gnb_1da">문의게시판</a>
+                        
+						
+						                    </li>
+				
+                                    </ul>
+            </div>
+        </div>
+        <div class="mask"></div>
+        <script type="text/javascript">
+            $( document ).ready(function(){
+                
+//                $(function () {
+//                    $('.mobile_menu > ul > li > a').click(function () {
+//                    $( this ).parent().find('ul').slideToggle();
+//                    $(this).parent().siblings().children().next().slideUp();
+//                    return false;
+//                });
+//                $('.mobile_menu > ul > li > a').bind('touchstart', function (e) {
+//                    $(this).trigger('click');
+//                    e.preventDefault();
+//                });
+//                });
+
+                $( "#mb-open-menu" ).click(function(){
+                    $( "#aside" ).animate({"right":"0px"}, 200);
+                    $( ".mask" ).css('display','block');
+                    $( ".close_menu" ).animate({"right":"20px"}, 200);
+                    $("body").css("position","fixed");
+                });
+
+                $( "#mobile_menu_close, .mask" ).click(function(){
+                    $( "#aside" ).animate({"right":"-100%"}, 200);
+                    $( ".close_menu" ).animate({"right":"-100%"}, 200);
+                      $( ".mask" ).css('display','none');
+                    $("body").css("position","relative");
+                });
+            });
+
+        </script>
+</div>
+
+<!-- } 콘텐츠 끝 -->
+
+<hr>
+
+<script>
+    new WOW().init();
+</script>
+
+<style>
+.nav-bar { 
+	display: none;
+	position:fixed;
+	top:14%;
+	right:0;
+	width:100px;
+	
+	text-align:center;
+	background:#fff;
+	border-top:1px solid #4bdeec;
+	border-right:0;
+	border-bottom:1px solid #4bdeec;
+	border-left:1px solid #4bdeec;
+	border-radius:8px 0 0 8px;
+	-o-border-radius:8px 0 0 8px;
+	-ms-border-radius:8px 0 0 8px;
+	-moz-border-radius:8px 0 0 8px;
+	-webkit-border-radius:8px 0 0 8px;
+	box-sizing:border-box;
+	-moz-box-sizing:border-box;
+	z-index:999;
+	box-shadow: -2px 0px 10px #b5b5b5;
+	
+	
+}
+	
+@media all and (max-width:980px){
+.nav-bar {display: none}
+}
+	
+	.sns-link {
+		overflow:hidden;
+		margin:0px 0;
+		padding: 0;
+	}
+	
+	
+	.sns-link li {list-style: none;margin:20px 4px;}
+	.sns-link li a {display:block;line-height:13.33px;font-size:13.33px;letter-spacing:-1px;color:#000;	}
+	.sns-link li a p {margin-top:1px;}
+	.btn-rolling {overflow:hidden; padding: 0}
+	.btn-rolling li {list-style: none;padding:0px;margin:9.5px 0;}
+	.btn-rolling li a {
+				display:inline-block;
+				width:16px;
+				height:16px;
+				background:#fff;
+				border:3px solid #3192f2;
+				border-radius:16px;
+				-o-border-radius:16px;
+				-ms-border-radius:16px;
+				-moz-border-radius:16px;
+				-webkit-border-radius:16px;
+			}
+				.btn-rolling li a:hover {
+					background:#3192f2;
+				}
+				.btn-rolling li a.active {
+					background:#3192f2;
+				}
+</style>
+
+
+<div class="nav-bar">
+    <ul class="sns-link">
+			 	
+	 	<li> <a href="https://talk.naver.com/WCDL9V" target="_blank"> <img src="../img/main/quick_01.png"></a> </li>
+	 	<li> <a href="https://pf.kakao.com/_qvabu" target="_blank"> <img src="../img/main/quick_07.png"></a> </li>
+	    <li> <a href="https://blog.naver.com/absolute1978" target="_blank"> <img src="../img/main/quick_03.png"></a> </li>
+		<li> <a href="https://www.facebook.com/1up.creative/" target="_blank"> <img src="../img/main/quick_04.png"></a> </li>
+       	<li> <a href="https://www.instagram.com/oneup__creative/" target="_blank"> <img src="../img/main/quick_05.png"></a> </li>
+       	<li> <a href="../../../index.html#part04"> <img src="../img/main/quick_06.png"></a> </li>
+
+    </ul>
+    
+  </div>
+
+
+
+<!-- 하단 시작 { -->
+<div id="ft">
+    <div id="ft_wr">
+<!--
+       <div id="ft_sns">
+            <ul>
+                
+                <li class="ft_sns5"><a  href="https://talk.naver.com/WCDL9V" target="_blank">kakao plus </a></li>
+                <li class="ft_sns2"><a  href="https://pf.kakao.com/_qvabu" target="_blank">kakao plus </a></li>
+                <li><a class="ft_sns_sns1" href="https://blog.naver.com/absolute1978" target="_blank">naver blog</a></li>
+                
+                <li class="ft_sns3"><a href="https://www.facebook.com/1up.creative/" target="_blank">facebook</a></li>
+                <li class="ft_sns4"><a href="https://www.instagram.com/oneup__creative/" target="_blank">instagram</a></li>
+            </ul>
+        </div>
+-->
+        <div id="ft_contact">
+            <strong><a href="tel:052-257-7558">070-4219-1951</a></strong>
+            <p>평일 : 09:00 - 18:00<br />(점심시간 13:00 - 14:00 / 주말, 공휴일 휴무)</p>
+        </div>
+        <div id="ft_link">
+<!--            <a href="introduce.html">회사소개</a>-->
+<!--            <a href="../../../bbs/content_privacy.html">개인정보보호정책</a>-->
+<!--            <a class="ft_link3" href="../../../bbs/content_provision.html">이메일무단수집거부</a>-->
+        </div>
+        
+        <div id="ft_company">
+            <ul>
+                <li class="ft_company1">상호 : 주식회사 리바이어던  </li>
+                <li class="ft_company2">대표 : 이정민</li>
+                <li class="ft_company3">주소 : 울산광역시 남구 대학로 164, 2층 205호 </li>
+<!--                <li class="ft_company4">메일 : absolute1978@naver.com</li>-->
+                <li class="ft_company5">사업자 등록번호 : 108-88-01922</li>
+<!--                <li class="ft_company6">통신판매업 신고번호 : <a href="javascript:;">[사업자정보확인]</a></li>-->
+            </ul>
+        </div>
+        
+        <div id="ft_copy">
+            Copyright &copy; <b>LEVIATHAN</b> <span>All rights reserved.</span>
+        </div>
+    </div>
+    <button type="button" id="top_btn"><i class="fa fa-arrow-up" aria-hidden="true"></i><span class="sound_only">상단으로</span></button>
+        <script>
+        
+        $(function() {
+            $("#top_btn").on("click", function() {
+                $("html, body").animate({scrollTop:0}, '500');
+                return false;
+            });
+        });
+        </script>
+</div>
+
+<!-- WIDERPLANET  SCRIPT START 2020.2.12 -->
+<div id="wp_tg_cts" style="display:none;"></div>
+
+
+<!-- // WIDERPLANET  SCRIPT END 2020.2.12 -->
+
+
+
+
+
+
+
+
+<!-- Channel Plugin Scripts -->
+<script>
+  (function() {
+    var w = window;
+    if (w.ChannelIO) {
+      return (window.console.error || window.console.log || function(){})('ChannelIO script included twice.');
+    }
+    var d = window.document;
+    var ch = function() {
+      ch.c(arguments);
+    };
+    ch.q = [];
+    ch.c = function(args) {
+      ch.q.push(args);
+    };
+    w.ChannelIO = ch;
+    function l() {
+      if (w.ChannelIOInitialized) {
+        return;
+      }
+      w.ChannelIOInitialized = true;
+      var s = document.createElement('script');
+      s.type = 'text/javascript';
+      s.async = true;
+      s.src = 'https://cdn.channel.io/plugin/ch-plugin-web.js';
+      s.charset = 'UTF-8';
+      var x = document.getElementsByTagName('script')[0];
+      x.parentNode.insertBefore(s, x);
+    }
+    if (document.readyState === 'complete') {
+      l();
+    } else if (window.attachEvent) {
+      window.attachEvent('onload', l);
+    } else {
+      window.addEventListener('DOMContentLoaded', l, false);
+      window.addEventListener('load', l, false);
+    }
+  })();
+  ChannelIO('boot', {
+    "pluginKey": "d7fc4072-3582-4ed7-af77-06651188b00a"
+  });
+</script>
+<!-- End Channel Plugin -->
+<!-- } 하단 끝 -->
+
+<script>
+$(function() {
+    // 폰트 리사이즈 쿠키있으면 실행
+    font_resize("container", get_cookie("ck_font_resize_rmv_class"), get_cookie("ck_font_resize_add_class"));
+});
+</script>
+
+
+
+<!-- ie6,7에서 사이드뷰가 게시판 목록에서 아래 사이드뷰에 가려지는 현상 수정 -->
+<!--[if lte IE 7]>
+<script>
+$(function() {
+    var $sv_use = $(".sv_use");
+    var count = $sv_use.length;
+
+    $sv_use.each(function() {
+        $(this).css("z-index", count);
+        $(this).css("position", "relative");
+        count = count - 1;
+    });
+});
+</script>
+<![endif]-->
+
+</body>
+</html>
